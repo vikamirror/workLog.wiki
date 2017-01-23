@@ -19,6 +19,7 @@ Refs
 
 * _[React ES5 ES6+ 對照表](http://blog.kdchang.cc/2016/04/04/react-react-native-es5-es6-cheat-sheet/)_
 * _[states,props,refs的區別](https://dotblogs.com.tw/lapland/2015/07/09/151782)_
+* _[如何在props改變後, 更新state](http://stackoverflow.com/questions/32414308/updating-state-on-props-change-in-react-form)_
 * _[Reactjs PropTypes使用方法](http://jamestw.logdown.com/posts/257890-257890-reactjs-prop)_
 * _[React單向資料流 父/子 兄弟組件間的溝通方式](https://segmentfault.com/a/1190000006831820)_
 * _[React如何將Props傳給所有小孩](http://stackoverflow.com/questions/32370994/how-to-pass-props-to-this-props-children)_
@@ -45,6 +46,21 @@ Refs
 * 單向資料流
 * MVCR 的完整前端框架
 
-# [Promise](https://github.com/then/promise)
 Refs
+* _[Redux官方繁體中文](http://chentsulin.github.io/redux/index.html)_
+* _[結合Redux跟React](http://www.ibm.com/developerworks/cn/web/wa-manage-state-with-redux-p2-david-geary/index.html?ca=drs-)_
+* _[Redux與Flux的比較](http://react-china.org/t/redux/2687)_
+
+Kits
+* [Redux Minimal](https://redux-minimal.js.org/)
+
+# [Promise](https://github.com/then/promise)
+* 非同步
+* ES6 Promise -> ES7 Async
+* 避免產生callback hell
+
+Refs
+
 * _[Promise交互比較](http://react-china.org/t/topic/5397/4)_
+* _[在呼叫下一個Ajax前 中斷現在的Ajax](http://stackoverflow.com/questions/3312960/jquery-abort-ajax-request-before-sending-another)_
+* _[取消HTTP Request](https://github.com/mzabriskie/axios/issues/333)_
