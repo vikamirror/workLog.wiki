@@ -90,3 +90,12 @@ Refs
 # CSS
 ### [Bootstrap v3](https://kkbruce.tw/bs3/CSS) [v4-alpha](https://v4-alpha.getbootstrap.com/examples/)
 ### [CSS3 Flexible Box](http://www.w3schools.com/css/css3_flexbox.asp)
+Refs
+* _[FlexBox兼容到IE8的跨瀏覽器解決方案](https://read01.com/6GjM8M.html)_
+* _[深入解析CSS3 Flexbox](http://www.oxxostudio.tw/articles/201501/css-flexbox.html)_
+* _[Flexbox在各家瀏覽器的min-height問題](https://philipwalton.com/articles/normalizing-cross-browser-flexbox-bugs/)_
+* _[解決Flexbox在IE的Table標籤無法運作的問題-display:block](http://stackoverflow.com/questions/35451371/flex-css-property-in-table-doesnt-work-on-ie-and-firefox)_
+
+### [Compass](https://github.com/Compass/compass)
+* CSS Framework 
+* $@include @import @mixin 
