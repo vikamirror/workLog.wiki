@@ -1,3 +1,11 @@
+# [Node.js](https://github.com/rvagg/node)
+### [npm](https://github.com/npm/npm)
+* JavaScript依賴管理
+* package.json
+
+Refs
+* _[dev, save, -g, 版本指定等常用指令](http://ju.outofmemory.cn/entry/249077)_
+
 ### [webpack](https://github.com/webpack/webpack)
 模組(module)系統
 
@@ -6,9 +14,9 @@
 
 Refs
 
-_[WEBPACK入門筆記](http://blog.kkbruce.net/2015/10/webpack.html#.WIYYnLZ95E6)_
+* _[WEBPACK入門筆記](http://blog.kkbruce.net/2015/10/webpack.html#.WIYYnLZ95E6)_
 
-# [React](https://github.com/facebook/react)
+# [React.js](https://github.com/facebook/react)
 Kits
 
 * [React-Scroll](https://github.com/fisshy/react-scroll)
@@ -63,6 +71,7 @@ Kits
 Refs
 * _[JavaScript中參數的傳值與傳址](JavaScript中參數的傳值與傳址)_
 * _[圖解JavaScript中的this指向什麼](http://www.imooc.com/article/1848)_
+* _[ForEach與SetTimeout-setTimeout的Closure](http://stackoverflow.com/questions/37977602/settimeout-not-working-inside-foreach)_
 * _[怎麼看FormData物件裡面包裝了什麼](http://stackoverflow.com/questions/17066875/how-to-inspect-formdata)_
 
 # [Promise](https://github.com/then/promise)
@@ -75,3 +84,6 @@ Refs
 * _[Promise交互比較](http://react-china.org/t/topic/5397/4)_
 * _[在呼叫下一個Ajax前 中斷現在的Ajax](http://stackoverflow.com/questions/3312960/jquery-abort-ajax-request-before-sending-another)_
 * _[取消HTTP Request](https://github.com/mzabriskie/axios/issues/333)_
+* _[讓AJAX在運作的時候跳出loading訊息](http://expect7.pixnet.net/blog/post/39829979-%5B%E7%A8%8B%E5%BC%8F%5D%5Bjquery%5D-%E8%AE%93ajax%E9%81%8B%E4%BD%9C%E7%9A%84%E6%99%82%E5%80%99%EF%BC%8C%E8%B7%B3%E5%87%BAloding%E7%9A%84%E8%A8%8A)_
+
+# [D3.js](https://github.com/d3/d3)
