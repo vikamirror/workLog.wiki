@@ -99,3 +99,7 @@ Refs
 ### [Compass](https://github.com/Compass/compass)
 * CSS Framework 
 * $@include @import @mixin 
+
+Kits
+* [Compass Docs](http://compass-style.org/reference/compass/css3/)
+* [Compass指令](http://compass-style.org/help/documentation/command-line/)
