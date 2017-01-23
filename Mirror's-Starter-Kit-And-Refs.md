@@ -91,6 +91,8 @@ Refs
 * _[讓AJAX在運作的時候跳出loading訊息](http://expect7.pixnet.net/blog/post/39829979-%5B%E7%A8%8B%E5%BC%8F%5D%5Bjquery%5D-%E8%AE%93ajax%E9%81%8B%E4%BD%9C%E7%9A%84%E6%99%82%E5%80%99%EF%BC%8C%E8%B7%B3%E5%87%BAloding%E7%9A%84%E8%A8%8A)_
 
 # [D3.js](https://github.com/d3/d3)
+* _[縮放台灣地圖](http://cynical-mirror.surge.sh/)_
+
 Refs
 * [D3 API](https://github.com/d3/d3/blob/master/API.md)
 
