@@ -16,6 +16,10 @@ Refs
 
 * _[WEBPACK入門筆記](http://blog.kkbruce.net/2015/10/webpack.html#.WIYYnLZ95E6)_
 
+### [Express.js](https://github.com/d3/d3/blob/master/API.md)
+* [MongoDB](https://mlab.com/)
+* [Mongoose API](http://mongoosejs.com/docs/api.html)
+
 # [React.js](https://github.com/facebook/react)
 Kits
 
@@ -87,6 +91,14 @@ Refs
 * _[讓AJAX在運作的時候跳出loading訊息](http://expect7.pixnet.net/blog/post/39829979-%5B%E7%A8%8B%E5%BC%8F%5D%5Bjquery%5D-%E8%AE%93ajax%E9%81%8B%E4%BD%9C%E7%9A%84%E6%99%82%E5%80%99%EF%BC%8C%E8%B7%B3%E5%87%BAloding%E7%9A%84%E8%A8%8A)_
 
 # [D3.js](https://github.com/d3/d3)
+Refs
+* [D3 API](https://github.com/d3/d3/blob/master/API.md)
+
+# [GoogleMap API](https://developers.google.com/maps/get-started/?hl=zh-tw)
+Refs
+
+* _[在縮放googleMap時 如何disable滑鼠wheelScroll](http://stackoverflow.com/questions/2330197/how-to-disable-mouse-scroll-wheel-scaling-with-google-maps-api)_
+
 # CSS
 ### [Bootstrap v3](https://kkbruce.tw/bs3/CSS) [v4-alpha](https://v4-alpha.getbootstrap.com/examples/)
 ### [CSS3 Flexible Box](http://www.w3schools.com/css/css3_flexbox.asp)
