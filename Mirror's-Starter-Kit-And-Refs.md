@@ -50,9 +50,20 @@ Refs
 * _[Redux官方繁體中文](http://chentsulin.github.io/redux/index.html)_
 * _[結合Redux跟React](http://www.ibm.com/developerworks/cn/web/wa-manage-state-with-redux-p2-david-geary/index.html?ca=drs-)_
 * _[Redux與Flux的比較](http://react-china.org/t/redux/2687)_
+* _[webpack + react + redux + es6](https://segmentfault.com/a/1190000005969488)_
 
 Kits
 * [Redux Minimal](https://redux-minimal.js.org/)
+* [Redux Form](http://redux-form.com/6.4.3/#/?_k=u7z0k8)
+
+# [Valina JavaScript](http://vanilla-js.com/)
+Kits
+* _[lodash](https://lodash.com/docs/4.17.4)_
+
+Refs
+* _[JavaScript中參數的傳值與傳址](JavaScript中參數的傳值與傳址)_
+* _[圖解JavaScript中的this指向什麼](http://www.imooc.com/article/1848)_
+* _[怎麼看FormData物件裡面包裝了什麼](http://stackoverflow.com/questions/17066875/how-to-inspect-formdata)_
 
 # [Promise](https://github.com/then/promise)
 * 非同步
