@@ -20,7 +20,14 @@ Refs
 * _[React ES5 ES6+ 對照表](http://blog.kdchang.cc/2016/04/04/react-react-native-es5-es6-cheat-sheet/)_
 * _[states,props,refs的區別](https://dotblogs.com.tw/lapland/2015/07/09/151782)_
 * _[Reactjs PropTypes使用方法](http://jamestw.logdown.com/posts/257890-257890-reactjs-prop)_
+* _[React單向資料流 父/子 兄弟組件間的溝通方式](https://segmentfault.com/a/1190000006831820)_
 * _[Input Value是空值時 不得送出](http://stackoverflow.com/questions/30187781/react-js-disable-button-when-input-is-empty)_
+* _[React表單組件來看State](http://www.cnblogs.com/ghost-xyx/p/5253567.html)_
+* _[React App中常見的跨網站攻擊漏洞](https://medium.com/@WendellLiu/%E5%9C%A8react-app%E4%B8%AD%E6%9C%80%E7%82%BA%E5%B8%B8%E8%A6%8B%E7%9A%84%E8%B7%A8%E7%AB%99%E6%94%BB%E6%93%8A%E6%BC%8F%E6%B4%9E-2fdd95f08466#.dragkeq9r)_
+
+Following Bloggers
+
+* _[寫React的那些事](http://ithelp.ithome.com.tw/users/20078318/ironman/1106?page=1)_
 
 ### [React-Router](https://github.com/ReactTraining/react-router)
 
@@ -30,6 +37,7 @@ Refs
 Refs
 
 * _[猴子也能看得懂的React教學](https://j6qup3.github.io/2016/08/19/%E7%8C%B4%E5%AD%90%E4%B9%9F%E8%83%BD%E7%9C%8B%E6%87%82%E7%9A%84-React-%E6%95%99%E5%AD%B8-4/#React-Router)_
+* _[React-Router取得現在路徑的方式](http://stackoverflow.com/questions/35843672/how-can-i-access-the-current-hash-location-on-react-router-2)_
 
 ### [Redux](https://github.com/reactjs/redux)
 * 單向資料流
