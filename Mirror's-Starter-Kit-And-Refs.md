@@ -125,3 +125,6 @@ Kits
 * [WOW.js](http://mynameismatthieu.com/WOW/docs.html)
 * [CSS KeyFrame過場動畫](https://msdn.microsoft.com/zh-tw/library/jj680076(v=vs.85).aspx)
 * [CSS Filter](https://msdn.microsoft.com/zh-tw/library/jj680076(v=vs.85).aspx)
+
+作品
+http://52.38.21.246:8081/eachNOW/front-end/homePage.jsp
