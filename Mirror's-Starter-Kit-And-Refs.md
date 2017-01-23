@@ -103,3 +103,11 @@ Refs
 Kits
 * [Compass Docs](http://compass-style.org/reference/compass/css3/)
 * [Compass指令](http://compass-style.org/help/documentation/command-line/)
+
+### Animation
+Kits
+
+* [Animate.css](https://daneden.github.io/animate.css/)
+* [WOW.js](http://mynameismatthieu.com/WOW/docs.html)
+* [CSS KeyFrame過場動畫](https://msdn.microsoft.com/zh-tw/library/jj680076(v=vs.85).aspx)
+* [CSS Filter](https://msdn.microsoft.com/zh-tw/library/jj680076(v=vs.85).aspx)
